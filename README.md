@@ -1,16 +1,101 @@
-## Hi there 👋
+<h1 align="center">Hello! I am Samuel Theodore Gunawan</h1>
+<p align="center">
+  Full-Stack Developer • AI Engineer
+</p>
 
-<!--
-**Sam-Gunawan/Sam-Gunawan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  End-to-end software and AI systems built to improve user outcomes, team productivity, and business process efficiency.
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="./assets/images/profile.jpg" width="160" alt="Samuel Theodore Gunawan Profile Photo" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Get to know me
+
+- Builds and ships across the full product lifecycle: frontend, backend, data, and deployment
+- Delivers AI-enabled solutions focused on measurable operational value
+- Strong fit for teams modernizing workflows through **LLM-based tools** and **AI agents**
+- Combines implementation speed with engineering quality and maintainability
+
+---
+
+## Education
+
+- **University of Arizona** — Bachelor of Science, **CGPA: 4.0**, **Summa Cum Laude**
+- **Sampoerna University** — Bachelor of Computer Science, **CGPA: 4.0**, **Summa Cum Laude**
+- **[SPARK](https://www.sampoernauniversity.ac.id/news/get-to-know-with-spark-presidential-scholarship-at-sampoerna-university)** Scholarship Recipient — fully-paid 4-year scholarship
+
+---
+
+## Tech stack
+
+### Languages
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+
+### Full-Stack & Infrastructure
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-0A0A0A?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+### AI / Data
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge)
+![LLM Workflows](https://img.shields.io/badge/LLM_Workflows-111827?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI_Agents-1F2937?style=for-the-badge)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
+---
+
+## Featured projects
+
+### [HMER-Graph-Transformer-Iterative-Refinement](https://github.com/Sam-Gunawan/HMER-Graph-Transformer-Iterative-Refinement)
+Handwritten Mathematical Expression Recognition using a novel Transformer parser with Graph Critic in an iterative refinement loop.  
+**Stack:** Jupyter Notebook, Python, TypeScript, HTML/CSS/SCSS
+
+### [GenLingo](https://github.com/Axeldarren/GenLingo)
+Interactive Streamlit app for learning and exploring evolving Gen Z and Gen Alpha slang.  
+**Stack:** Python  
+**Live Demo:** https://gen-lingo.streamlit.app/
+
+### [Gerobakku](https://github.com/Sam-Gunawan/Gerobakku)
+Discovery platform for Indonesian street food vendors with map-based exploration, vendor profiles, and reviews.  
+**Stack:** TypeScript, Angular, Python REST API, PostgreSQL, Docker  
+
+### [SOSMIT](https://github.com/Sam-Gunawan/SOSMIT)
+IT stock opname management web app with complex asset workflows.  
+**Stack:** TypeScript, Go, PostgreSQL, Docker  
+
+### [Jlaja](https://github.com/Sam-Gunawan/Jlaja)
+Personalized travel planning app focused on convenience and collaboration.  
+**Stack:** Kotlin
+
+### [Crime-Detection-ML](https://github.com/Sam-Gunawan/Crime-Detection-ML)
+ML project exploring prediction of crime patterns by time/location context.  
+**Stack:** Python  
+**Live Demo:** https://crime-forecasting-ml.streamlit.app/
+
+---
+
+## Value for teams
+
+- Build full-stack products from concept to deployment
+- Design AI-assisted workflows that reduce manual steps in business operations
+- Orchestrate LLM tools and agent-based automations for higher throughput and better decision support
+- Translate technical systems into clear product and operational outcomes
+
+---
+
+## Contact
+
+- GitHub: https://github.com/Sam-Gunawan
+- LinkedIn: https://www.linkedin.com/in/samuel-theodore-gunawan/
+- Email: [samuelgunawan2004@gmail.com](mailto:samuelgunawan2004@gmail.com)
