@@ -1,14 +1,13 @@
 <h1 align="center">Hello! I am Samuel Theodore Gunawan</h1>
 <p align="center">
+  <img src="./assets/images/su_defense_closeup.JPG" width="320" alt="Samuel Theodore Gunawan Profile Photo" />
+</p>
+<p align="center">
   Full-Stack Developer • AI Engineer
 </p>
 
 <p align="center">
   End-to-end software and AI systems built to improve user outcomes, team productivity, and business process efficiency.
-</p>
-
-<p align="center">
-  <img src="./assets/images/profile.jpg" width="160" alt="Samuel Theodore Gunawan Profile Photo" />
 </p>
 
 ---
@@ -58,24 +57,24 @@
 ## Featured projects
 
 ### [HMER-Graph-Transformer-Iterative-Refinement](https://github.com/Sam-Gunawan/HMER-Graph-Transformer-Iterative-Refinement)
-Handwritten Mathematical Expression Recognition using a novel Transformer parser with Graph Critic in an iterative refinement loop.  
+Handwritten Mathematical Expression Recognition using a novel Transformer parser with Graph Critic in an iterative refinement loop. In other words, a cool AI model that can read your handwriting and translate it directly to LaTeX, the digital math syntax. 
 **Stack:** Jupyter Notebook, Python, TypeScript, HTML/CSS/SCSS
 
 ### [GenLingo](https://github.com/Axeldarren/GenLingo)
-Interactive Streamlit app for learning and exploring evolving Gen Z and Gen Alpha slang.  
+Interactive web-app for learning and exploring evolving Gen Z and Gen Alpha slang. Aimed for older generations to learn and relate with younger folks.  
 **Stack:** Python  
 **Live Demo:** https://gen-lingo.streamlit.app/
 
 ### [Gerobakku](https://github.com/Sam-Gunawan/Gerobakku)
-Discovery platform for Indonesian street food vendors with map-based exploration, vendor profiles, and reviews.  
+Discovery platform for Indonesian street food vendors with map-based exploration, vendor profiles, and reviews. Think GoFood, but for street vendors, how amazing would that be?
 **Stack:** TypeScript, Angular, Python REST API, PostgreSQL, Docker  
 
 ### [SOSMIT](https://github.com/Sam-Gunawan/SOSMIT)
-IT stock opname management web app with complex asset workflows.  
+IT stock opname management web app with complex asset workflows, built to streamline logistic business processes.  
 **Stack:** TypeScript, Go, PostgreSQL, Docker  
 
 ### [Jlaja](https://github.com/Sam-Gunawan/Jlaja)
-Personalized travel planning app focused on convenience and collaboration.  
+Personalized travel planning app focused on convenience and collaboration powered with Agentic workflows.  
 **Stack:** Kotlin
 
 ### [Crime-Detection-ML](https://github.com/Sam-Gunawan/Crime-Detection-ML)
