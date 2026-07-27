@@ -57,7 +57,7 @@
 ## Featured projects
 
 ### [HMER-Graph-Transformer-Iterative-Refinement](https://github.com/Sam-Gunawan/HMER-Graph-Transformer-Iterative-Refinement)
-Handwritten Mathematical Expression Recognition using a novel Transformer parser with Graph Critic in an iterative refinement loop. In other words, a cool AI model that can read your handwriting and translate it directly to LaTeX, the digital math syntax. 
+Handwritten Mathematical Expression Recognition using a novel Transformer parser with Graph Critic in an iterative refinement loop. In other words, a cool AI model that can read your handwriting and translate it directly to LaTeX, the digital math syntax.  
 **Stack:** Jupyter Notebook, Python, TypeScript, HTML/CSS/SCSS
 
 ### [GenLingo](https://github.com/Axeldarren/GenLingo)
@@ -66,7 +66,7 @@ Interactive web-app for learning and exploring evolving Gen Z and Gen Alpha slan
 **Live Demo:** https://gen-lingo.streamlit.app/
 
 ### [Gerobakku](https://github.com/Sam-Gunawan/Gerobakku)
-Discovery platform for Indonesian street food vendors with map-based exploration, vendor profiles, and reviews. Think GoFood, but for street vendors, how amazing would that be?
+Discovery platform for Indonesian street food vendors with map-based exploration, vendor profiles, and reviews. Think GoFood, but for street vendors, how amazing would that be?  
 **Stack:** TypeScript, Angular, Python REST API, PostgreSQL, Docker  
 
 ### [SOSMIT](https://github.com/Sam-Gunawan/SOSMIT)
