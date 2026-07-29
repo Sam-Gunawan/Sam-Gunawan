@@ -2,13 +2,13 @@
 <p align="center">
   <img src="./assets/images/su_defense_closeup.JPG" width="320" alt="Samuel Theodore Gunawan Profile Photo" />
 </p>
-<p align="center">
+<h2 align="center">
   Full-Stack Developer • AI Engineer
-</p>
+</h2>
 
-<p align="center">
-  End-to-end software and AI systems built to improve user outcomes, team productivity, and business process efficiency.
-</p>
+<h3 align="center">
+  Specalizing in end-to-end software and AI systems built to improve user outcomes, team productivity, and streamline business processes.
+</h3>
 
 ---
 
