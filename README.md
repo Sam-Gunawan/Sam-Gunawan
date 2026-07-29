@@ -56,7 +56,7 @@
 
 ## Featured projects
 
-### [HMER-Graph-Transformer-Iterative-Refinement](https://github.com/Sam-Gunawan/HMER-Graph-Transformer-Iterative-Refinement)
+### [GRAFTER: HMER AI Model](https://github.com/Sam-Gunawan/GRAFTER-HMER)
 Handwritten Mathematical Expression Recognition using a novel Transformer parser with Graph Critic in an iterative refinement loop. In other words, a cool AI model that can read your handwriting and translate it directly to LaTeX, the digital math syntax.  
 **Stack:** Jupyter Notebook, Python, TypeScript, HTML/CSS/SCSS
 
