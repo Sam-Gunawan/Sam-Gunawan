@@ -1,4 +1,5 @@
 <h1 align="center">Hello! I am Samuel Theodore Gunawan</h1>
+<p align="center">Check me out: www.samuelgunawan.dev</p>
 <p align="center">
   <img src="./assets/images/su_defense_closeup.JPG" width="320" alt="Samuel Theodore Gunawan Profile Photo" />
 </p>
