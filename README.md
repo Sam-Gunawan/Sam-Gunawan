@@ -19,6 +19,7 @@
 - Delivers AI-enabled solutions focused on measurable operational value
 - Strong fit for teams modernizing workflows through **LLM-based tools** and **AI agents**
 - Combines implementation speed with engineering quality and maintainability
+- **Currently working as an AI Engineer at Transsion Holdings!**
 
 ---
 
